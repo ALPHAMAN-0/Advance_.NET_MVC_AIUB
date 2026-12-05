@@ -1,26 +1,33 @@
-# Documentation index
+# Advance .NET MVC course exercises: documentation
 
-Last reviewed: 2026-12-05
+This repository holds seven small ASP.NET Core MVC web applications on .NET 10. They are course exercises, and each one shows one MVC topic. Six keep their data in memory, and one reads an Employee table from SQL Server.
 
-This folder holds the design documentation for the repository. It follows docs-as-code: the documents are Markdown files in the same repository as the code.
+## The five pillars
 
-The repository is a collection of seven small ASP.NET Core MVC applications for course exercises. Each application is self-contained. See the arc42 overview for details.
+| # | Pillar | What it answers | Start here |
+|---|--------|-----------------|------------|
+| 1 | Docs as Code | How these docs are written, reviewed and kept current | [01-docs-as-code](01-docs-as-code/README.md) |
+| 2 | arc42 | The whole architecture, in 12 standard sections | [02-arc42](02-arc42/README.md) |
+| 3 | C4 model | Architecture diagrams: context, containers, components and code | [03-c4-model](03-c4-model/README.md) |
+| 4 | ADR (MADR) | Why each significant technical decision was made | [04-adr](04-adr/README.md) |
+| 5 | RTM | Requirement, design, code and test, and the gaps | [05-rtm](05-rtm/README.md) |
 
-## What is in this folder
+## Where to start
 
-| Folder or file | Contents |
-|----------------|----------|
-| [architecture/README.md](architecture/README.md) | arc42 architecture documentation, one file per section (12 sections) |
-| [adr/README.md](adr/README.md) | Architecture Decision Records: the key technical choices and why they were made |
-| [requirements/traceability-matrix.md](requirements/traceability-matrix.md) | Requirements traceability matrix: requirement, design, code and verification |
+| You are... | Read |
+|------------|------|
+| New to the repository | [arc42 section 1, Introduction](02-arc42/01-introduction-and-goals.md), then [C4 Level 1](03-c4-model/01-system-context.md) and [Level 2](03-c4-model/02-container.md) |
+| About to change the code | [Docs as Code guide](01-docs-as-code/README.md) and the [ADR index](04-adr/README.md) |
+| Reviewing or testing | [Traceability matrix](05-rtm/README.md) |
+| Running the applications | [arc42 section 7, Deployment view](02-arc42/07-deployment-view.md) |
+| Looking for a security issue | [arc42 section 11, Risks](02-arc42/11-risks-and-technical-debt.md), item R-01 |
 
-Start with the [arc42 index](architecture/README.md).
+## Other documentation
 
-## Docs as code
+Not applicable: the `docs/` folder holds only the five pillars. Each application's own `Views` and `wwwroot` folders are part of the code, not of the documentation.
 
-- Docs live in this repository, next to the code they describe.
-- Docs are Markdown. Diagrams are Mermaid, written inline so they render on GitHub.
-- A change that alters behaviour, structure or deployment updates the matching doc in the same pull request as the code.
-- A new architectural decision gets a new ADR. Never rewrite an accepted ADR. Mark it superseded and write a new ADR.
-- Every new requirement gets a row in the traceability matrix.
-- If a doc and the code disagree, fix one of them in the same change.
+## Status
+
+| Generated | Commit | Scope |
+|-----------|--------|-------|
+| 2026-12-06 | `8082cfe` | Whole repository. Converted from the earlier arc42 and ADR layout to the five pillars. Facts re-checked against the code. |
